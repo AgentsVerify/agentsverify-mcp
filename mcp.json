@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agentsverify": {
+      "url": "https://api.agentsverify.dev/mcp"
+    }
+  }
+}

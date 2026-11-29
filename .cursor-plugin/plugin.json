@@ -1,0 +1,20 @@
+{
+  "name": "agentsverify",
+  "version": "1.0.0",
+  "description": "Verify emails and prospect lists before outreach, including catch-all addresses, with clear results and reason codes.",
+  "author": {
+    "name": "AgentsVerify",
+    "email": "support@agentsverify.dev"
+  },
+  "homepage": "https://agentsverify.dev",
+  "repository": "https://github.com/AgentsVerify/agentsverify-mcp",
+  "license": "MIT",
+  "keywords": [
+    "email verification",
+    "email validation",
+    "catch-all",
+    "deliverability",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}

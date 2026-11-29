@@ -1,0 +1,11 @@
+{
+  "name": "agentsverify",
+  "version": "1.0.0",
+  "description": "Verify emails and prospect lists, including catch-all addresses, with AgentsVerify.",
+  "mcpServers": {
+    "agentsverify": {
+      "httpUrl": "https://api.agentsverify.dev/mcp"
+    }
+  },
+  "contextFileName": "skills/email-verification/SKILL.md"
+}
