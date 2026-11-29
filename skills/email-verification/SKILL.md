@@ -43,4 +43,4 @@ One credit per unique billable result. `unknown`, syntax-invalid inputs and serv
 ## Links
 
 - [Documentation](https://docs.agentsverify.dev/quickstart) · [Verification workflow](https://docs.agentsverify.dev/guides/verification-workflow.md) · [API reference](https://docs.agentsverify.dev/api-reference.md)
-- [MCP server guide](https://docs.agentsverify.dev/integrations/mcp) · [Benchmarks](https://agentsverify.dev/leaderboard)
+- [MCP server guide](https://docs.agentsverify.dev/integrations/mcp) · [Email verification benchmark](https://agentsverify.dev/leaderboard)

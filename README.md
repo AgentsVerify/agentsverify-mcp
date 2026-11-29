@@ -6,7 +6,7 @@ Verify email addresses and prospect lists from your AI assistant, including addr
 
 - **Remote MCP server:** `https://api.agentsverify.dev/mcp` (Streamable HTTP, OAuth sign-in)
 - **Results:** `valid`, `invalid`, `catch_all` or `unknown`, with `reason_code` and the `is_disposable`, `is_accept_all` and `is_role` properties
-- **Benchmarks:** [how AgentsVerify and other verifiers classified the same test list](https://agentsverify.dev/leaderboard)
+- See how AgentsVerify and other email verifiers classified the same test list: [Email verification benchmark](https://agentsverify.dev/leaderboard)
 
 Sign in to your AgentsVerify workspace when your client prompts you. New verifications use your workspace credits; reading saved results is free. [Pricing](https://agentsverify.dev/pricing)
 
