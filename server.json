@@ -3,7 +3,7 @@
   "name": "dev.agentsverify/mcp",
   "title": "AgentsVerify",
   "description": "Verify emails and bulk lists, including catch-all addresses, with reason codes and flags.",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "websiteUrl": "https://docs.agentsverify.dev/integrations/mcp",
   "icons": [
     {
